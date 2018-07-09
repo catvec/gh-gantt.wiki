@@ -7,4 +7,7 @@
 - Models
 	- [[Repository Model]]
 	- [[Milestone Model]]
-	- [[Issue Model]]
+	- Issue
+		- [[Issue Model]]
+		- [[Issue Assignee Model]]
+		- [[Issue Label Model]]
