@@ -13,4 +13,4 @@ Request:
 
 Response:
 
-- Labels ([]String)
+- Labels ([][[Label Model]])
