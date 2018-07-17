@@ -9,22 +9,22 @@ System specifications.
 - [Labels](#labels)
 
 # Repositories
-## Get Repositories
+## List Repositories
 List all available GitHub repositories.  
 
-Fulfilled by [[Repositories Service#get]]
+Fulfilled by [[Repositories Service#list]]
 
 # Milestones
-## Get Milestones
+## List Milestones
 List all ZenHub milestones from a GitHub repository.  
 
-Fulfilled by [[Milestones Service#get]].
+Fulfilled by [[Milestones Service#list]].
 
 # Issues
 ## Display Issues
 Display issues from GitHub repository.  
 
-Fulfilled by [[Issues Service#get]].  
+Fulfilled by [[Issues Service#list]].  
 
 Show:
 
@@ -35,7 +35,7 @@ Show:
 ## Order Issues
 Determine in which order issues will be displayed.  
 
-Fulfilled by [[Issues Service#get]].  
+Fulfilled by [[Issues Service#list]].  
 
 Order by:
 
@@ -46,7 +46,7 @@ Order by:
 ## Filter Issues
 Determine which issues should be displayed.  
 
-Fulfilled by [[Issues Service#get]].  
+Fulfilled by [[Issues Service#list]].  
 
 Filter by:
 
@@ -56,12 +56,13 @@ Filter by:
 - Status (ie., open or closed)
 
 # Users
-## Get User
-Retrieve a user.
+## List Users
+Retrieve all users who have participated in a repository.
+
+Fulfilled by [[Users Service#list]]
 
 # Labels
-## Get Labels
-Get all labels in a repository.
+## List Labels
+List all labels in a repository.
 
-TODO: Decide how much detail we want to save from the GitHub API
-Mirror all user, label, issue information in a database to search? Mirror only some in database and cache the rest?
+Fulfilled by [[Labels Service#list]]

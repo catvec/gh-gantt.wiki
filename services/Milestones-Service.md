@@ -2,9 +2,9 @@
 Actions related to ZenHub milestones.
 
 # Table Of Contents
-- [Get](#get)
+- [List](#list)
 
-# Get
+# List
 Retrieve all milestones in a repository.  
 
 Request:

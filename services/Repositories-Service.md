@@ -2,9 +2,9 @@
 Actions related to GitHub repositories.
 
 # Table Of Contents
-- [Get](#get)
+- [List](#list)
 
-# Get
+# List
 Retrieve all of a user's GitHub repositories.  
 
 Request: None
