@@ -14,7 +14,7 @@ Request:
 - Repository Id (String)
 - Start date (Optional, Date time)
 - End date (Optional, Date time)
-- Milestone Id (Optional, String)
+- Milestone Ids (Optional, []String)
 - Assignee Ids (Optional, []String)
 - Status (Optional, String)
 	- Either "open" or "closed"
