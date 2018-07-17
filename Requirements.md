@@ -3,10 +3,17 @@ System specifications.
 
 # Table Of Contents
 - [Repositories](#repository)
-- [Milestones](#milestones)
-- [Issues](#issues)
+	- [List Repositories](#list-repositories)
 - [Users](#users)
+	- [List Users](#list-users)
+- [Milestones](#milestones)
+	- [List Milestones](#list-milestones)
 - [Labels](#labels)
+	- [List Labels](#list-labels)
+- [Issues](#issues)
+	- [Display Issues](#display-issues)
+	- [Order Issues](#order-issues)
+	- [Filter Issues](#filter-issues)
 
 # Repositories
 ## List Repositories
