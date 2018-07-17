@@ -6,7 +6,7 @@
 - Name (String)
 - Body (String)
 - Estimate (Integer)
-- Labels ([][[Label Model]])
+- Label Ids ([]String)
 - Milestone Id (String)
 - Epic Id (String)
 - Assignee Ids ([]String)
