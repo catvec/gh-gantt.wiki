@@ -14,3 +14,6 @@
 	- [[Label Model]]
 	- [[Issue Model]]
 	- [[GH Auth Token]]
+- Unofficial ZenHub API
+	- [[Unofficial ZenHub Dependencies Endpoint]]
+- [[Legacy Endpoints]]
