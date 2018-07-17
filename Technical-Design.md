@@ -54,7 +54,7 @@ GH Gantt breaks different concerns into different services.
 Services communicate with the frontend and each other via GRPC.  
 
 Services will not be split out into separate servers. Instead they will run under one monolithic application. The
-concept of services is not to split code bases but to organize endpoints with a common purpose.  
+purpose of using services is not to split code bases but to organize endpoints with a common purpose.  
 
 Services will be written in Go.
 
