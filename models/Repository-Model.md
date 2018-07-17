@@ -4,3 +4,4 @@
 - Id (String)
 	- GitHub id
 - Name (String)
+- Description (String)
