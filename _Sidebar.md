@@ -1,5 +1,6 @@
 - [[Home]]
 - [[Requirements]]
+- [[Technical Design]]
 - Services
 	- [[Repositories Service]]
 	- [[Users Service]]
@@ -12,3 +13,4 @@
 	- [[Milestone Model]]
 	- [[Label Model]]
 	- [[Issue Model]]
+	- [[GH Auth Token]]
