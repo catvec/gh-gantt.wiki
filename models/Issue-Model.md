@@ -8,5 +8,9 @@
 - Estimate (Integer)
 - Label Ids ([]String)
 - Milestone Id (String)
-- Epic Id (String)
+- Epic Ids ([]String)
 - Assignee Ids ([]String)
+- Status (String)
+	- Either:
+		- "open"
+		- "closed"
