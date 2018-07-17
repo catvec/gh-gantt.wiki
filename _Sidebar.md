@@ -2,12 +2,12 @@
 - [[Requirements]]
 - Services
 	- [[Repositories Service]]
+	- [[Users Service]]
 	- [[Milestones Service]]
+	- [[Labels Service]]
 	- [[Issues Service]]
 - Models
 	- [[Repository Model]]
+	- [[User Model]]
 	- [[Milestone Model]]
-	- Issue
-		- [[Issue Model]]
-		- [[Issue Assignee Model]]
-		- [[Issue Label Model]]
+	- [[Issue Model]]
