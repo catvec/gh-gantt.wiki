@@ -7,7 +7,7 @@ Actions related to GitHub repositories.
 # List
 Retrieve all of a user's GitHub repositories.  
 
-Request: None
+Request: None (GitHub user is provided by the authentication context)
 
 Response:
 

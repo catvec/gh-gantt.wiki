@@ -5,11 +5,11 @@ Actions related to GitHub Users.
 - [List](#list)
 
 # List
-List all users who have participated in issues.  
+List all users who have participated in a repository's issues.
 
 Request:
 
-- Repository (String)
+- Repository Id (String)
 
 Response:
 

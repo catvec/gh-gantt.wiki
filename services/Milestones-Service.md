@@ -9,7 +9,7 @@ Retrieve all milestones in a repository.
 
 Request:
 
-- Repository Id (Required, String)
+- Repository Id (String)
 - Status (Optional, String)
 	- Either "open" or "closed"
 	- Defaults to "open"
