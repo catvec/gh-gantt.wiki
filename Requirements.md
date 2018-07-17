@@ -50,6 +50,9 @@ Show:
 - Issue name
 - Estimate
 - Labels
+- Milestones
+- Epics
+- Assignees
 
 ## Order Issues
 Determine in which order issues will be displayed.  
@@ -70,6 +73,6 @@ Fulfilled by [[Issues Service#list]].
 Filter by:
 
 - Time range (ex., daily, weekly, monthly)
-- Milestone
-- Assignee
+- Milestones
+- Assignees
 - Status (ie., open or closed)
