@@ -10,4 +10,5 @@
 	- [[Repository Model]]
 	- [[User Model]]
 	- [[Milestone Model]]
+	- [[Label Model]]
 	- [[Issue Model]]
