@@ -21,11 +21,23 @@ List all available GitHub repositories.
 
 Fulfilled by [[Repositories Service#list]]
 
+# Users
+## List Users
+Retrieve all users who have participated in a repository.
+
+Fulfilled by [[Users Service#list]]
+
 # Milestones
 ## List Milestones
 List all ZenHub milestones from a GitHub repository.  
 
 Fulfilled by [[Milestones Service#list]].
+
+# Labels
+## List Labels
+List all labels in a repository.
+
+Fulfilled by [[Labels Service#list]]
 
 # Issues
 ## Display Issues
@@ -48,7 +60,7 @@ Order by:
 
 - Issue's milestone start and end date
 - Dependencies
-- hierarchy
+- Hierarchy
 
 ## Filter Issues
 Determine which issues should be displayed.  
@@ -61,15 +73,3 @@ Filter by:
 - Milestone
 - Assignee
 - Status (ie., open or closed)
-
-# Users
-## List Users
-Retrieve all users who have participated in a repository.
-
-Fulfilled by [[Users Service#list]]
-
-# Labels
-## List Labels
-List all labels in a repository.
-
-Fulfilled by [[Labels Service#list]]
