@@ -1,8 +1,7 @@
 # Milestone Model
 ## Data
 
-- Id (String)
-	- ZenHub id
+- ZenHub Id (String)
 - Name (String)
 - Description (String)
 - Start Date (Date)

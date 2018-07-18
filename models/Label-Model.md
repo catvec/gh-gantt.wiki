@@ -1,7 +1,6 @@
 # Label Model
 ## Data
 
-- Id (String)
-	- GitHub Id
+- GitHub Id (String)
 - Name (String)
 - Color (String)

@@ -11,11 +11,11 @@ By default returns all open issues in a repository. A series of filters can be p
 
 Request:
 
-- Repository Id (String)
+- Repository GitHub Id (String)
 - Start date (Optional, Date time)
 - End date (Optional, Date time)
-- Milestone Ids (Optional, []String)
-- Assignee Ids (Optional, []String)
+- Milestone ZenHub Ids (Optional, []String)
+- Assignee GitHub Ids (Optional, []String)
 - Status (Optional, String)
 	- Either "open" or "closed"
 	- Defaults to "open"

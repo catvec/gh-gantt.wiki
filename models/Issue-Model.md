@@ -1,8 +1,7 @@
 # Issue Model
 ## Data
 
-- Id (String)
-	- GitHub Id
+- GitHub Id (String)
 - Name (String)
 - Body (String)
 - Estimate (Integer)

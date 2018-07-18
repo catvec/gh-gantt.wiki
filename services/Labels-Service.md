@@ -9,7 +9,7 @@ Lists all labels in a repository.
 
 Request:
 
-- Repository Id (String)
+- Repository GitHub Id (String)
 
 Response:
 

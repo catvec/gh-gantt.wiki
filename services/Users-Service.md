@@ -9,7 +9,7 @@ List all users who have participated in a repository's issues.
 
 Request:
 
-- Repository Id (String)
+- Repository GitHub Id (String)
 
 Response:
 

@@ -1,7 +1,6 @@
 # Repository Model
 ## Data
 
-- Id (String)
-	- GitHub id
+- GitHub Id (String)
 - Name (String)
 - Description (String)

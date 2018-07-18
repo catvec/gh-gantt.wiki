@@ -5,8 +5,7 @@ This model will never be returned by a service. Instead it will be used internal
 
 ## Data
 
-- Id (String)
-	- GH Gantt unique id
+- GitHub Id (String)
 - User Id (String)
 	- GitHub Id
 - Token (String)
