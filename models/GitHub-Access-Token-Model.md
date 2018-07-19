@@ -1,12 +1,10 @@
-# GH Auth Token
-Stores a GitHub authentication token for a specific user.  
+# GitHub Access Token Model
+Stores a GitHub access token for a specific user.  
 
 This model will never be returned by a service. Instead it will be used internally to authenticate with the GitHub API.
 
 ## Data
 
-- GitHub Id (String)
-- User Id (String)
-	- GitHub Id
-- Token (String)
+- GitHub User Id (String)
+- Access Token (String)
 	- Encrypted GitHub API token

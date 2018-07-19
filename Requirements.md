@@ -2,11 +2,11 @@
 System specifications.
 
 # Table Of Contents
-- [Repositories](#repository)
-	- [List Repositories](#list-repositories)
 - [Users](#users)
 	- [Login](#login)
 	- [List Users](#list-users)
+- [Repositories](#repository)
+	- [List Repositories](#list-repositories)
 - [Milestones](#milestones)
 	- [List Milestones](#list-milestones)
 - [Labels](#labels)
@@ -16,15 +16,13 @@ System specifications.
 	- [Order Issues](#order-issues)
 	- [Filter Issues](#filter-issues)
 
-# Repositories
-## List Repositories
-List all available GitHub repositories.  
-
-Fulfilled by [[Repositories Service#list]]
-
 # Users
 ## Login
 Login to GitHub via OAuth.  
+
+fulfilled by [[GitHub Auth Service#exchangeoauthcode]], 
+[[GitHub Access Tokens Service#save]], [[GitHub Access Tokens Service#get]],
+[[GitHub Login Endpoint]], and [[GitHub OAuth Callback Endpoint]]
 
 TODO: Decide if we want to login via ZenHub for each user or have 1 ZenHub API token for the entire application.
 
@@ -32,6 +30,12 @@ TODO: Decide if we want to login via ZenHub for each user or have 1 ZenHub API t
 Retrieve all users who have participated in a repository.
 
 Fulfilled by [[Users Service#list]]
+
+# Repositories
+## List Repositories
+List all available GitHub repositories.  
+
+Fulfilled by [[Repositories Service#list]]
 
 # Milestones
 ## List Milestones
