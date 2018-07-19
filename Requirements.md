@@ -22,9 +22,9 @@ Login to GitHub via OAuth.
 
 Fulfilled by [[GitHub Auth Service#exchangeoauthcode]], 
 [[GitHub Access Tokens Service#save]], [[GitHub Access Tokens Service#get]],
-[[GitHub Login Endpoint]], and [[GitHub OAuth Callback Endpoint]]
-
-TODO: Decide if we want to login via ZenHub for each user or have 1 ZenHub API token for the entire application.
+[[GitHub Login Endpoint]], [[GitHub OAuth Callback Endpoint]], 
+[[ZenHub API Tokens Service#save]], [[ZenHub API Tokens Service#get]], and 
+[[ZenHub API Token Model]].
 
 ## List Users
 Retrieve all users who have participated in a repository.
