@@ -1,7 +1,8 @@
 # Legacy Endpoints
 This page details the legacy HTTP endpoints which currently exist in the server.  
 
-These endpoints will soon be refactored into GRPC service methods and this page will be deleted.
+These endpoints will soon be refactored into GRPC service methods and this page 
+will be deleted.
 
 # Table Of Contents
 - [Issues Endpoints](#issues-endpoints)
@@ -24,5 +25,6 @@ Body:
 	  [GitHub Issue](https://godoc.org/github.com/google/go-github/github#Issue) 
 	  with additional `blocking` and `blocked_by` fields. Which indicate 
 	  dependency information.
-- `errors` (`[]String`): Array of error messages. Always empty when HTTP code 200.
+- `errors` (`[]String`): Array of error messages. Always empty when HTTP code 
+	200.
 

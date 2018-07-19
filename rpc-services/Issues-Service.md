@@ -7,7 +7,8 @@ Actions related to GitHub issues.
 # List
 Retrieves a list of issues for a repository.  
 
-By default returns all open issues in a repository. A series of filters can be provided to augment the results returned.  
+By default returns all open issues in a repository. A series of filters can be 
+provided to augment the results returned.  
 
 Request:
 

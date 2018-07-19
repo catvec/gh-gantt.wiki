@@ -1,7 +1,8 @@
 # GitHub Login Attempt Model
 Stores information about an authorization request to the GitHub API.  
 
-Never returned by a service, stored in DB and used internally to verify GitHub login attempts.
+Never returned by a service, stored in DB and used internally to verify GitHub 
+login attempts.
 
 ## Data
 
@@ -11,5 +12,7 @@ Never returned by a service, stored in DB and used internally to verify GitHub l
 	- Date and time login attempt happened
 	- Used to delete model after 5 minutes
 - State (String)
-	- Unique value given to the GitHub authorize endpoint and returned to the [[GitHub OAuth Callback Endpoint]]
-	- Used to ensure that the request to login via GitHub came from the application itself
+	- Unique value given to the GitHub authorize endpoint and returned to the 
+		[[GitHub OAuth Callback Endpoint]]
+	- Used to ensure that the request to login via GitHub came from the 
+		application itself
