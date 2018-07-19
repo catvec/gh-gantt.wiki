@@ -20,7 +20,7 @@ System specifications.
 ## Login
 Login to GitHub via OAuth.  
 
-fulfilled by [[GitHub Auth Service#exchangeoauthcode]], 
+Fulfilled by [[GitHub Auth Service#exchangeoauthcode]], 
 [[GitHub Access Tokens Service#save]], [[GitHub Access Tokens Service#get]],
 [[GitHub Login Endpoint]], and [[GitHub OAuth Callback Endpoint]]
 
