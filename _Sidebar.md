@@ -15,7 +15,7 @@
 - Models
 	- [[User Model]]
 	- [[GitHub Login Attempt Model]]
-	- [[GitHub Auth Token Model]]
+	- [[GitHub Access Token Model]]
 	- [[Repository Model]]
 	- [[Milestone Model]]
 	- [[Label Model]]
