@@ -1,17 +1,22 @@
 - [[Home]]
 - [[Requirements]]
 - [[Technical Design]]
-- Services
-	- [[GH Auth Service]]
-	- [[Repositories Service]]
+- RPC Services
 	- [[Users Service]]
+	- [[GitHub Auth Service]]
+	- [[GitHub Access Tokens Service]]
+	- [[Repositories Service]]
 	- [[Milestones Service]]
 	- [[Labels Service]]
 	- [[Issues Service]]
+- HTTP Endpoints
+	- [[GitHub Login Endpoint]]
+	- [[GitHub OAuth Callback Endpoint]]
 - Models
-	- [[GH Auth Token]]
-	- [[Repository Model]]
 	- [[User Model]]
+	- [[GitHub Login Attempt Model]]
+	- [[GitHub Auth Token Model]]
+	- [[Repository Model]]
 	- [[Milestone Model]]
 	- [[Label Model]]
 	- [[Issue Model]]
