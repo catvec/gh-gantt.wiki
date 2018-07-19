@@ -2,18 +2,19 @@
 - [[Requirements]]
 - [[Technical Design]]
 - Services
+	- [[GH Auth Service]]
 	- [[Repositories Service]]
 	- [[Users Service]]
 	- [[Milestones Service]]
 	- [[Labels Service]]
 	- [[Issues Service]]
 - Models
+	- [[GH Auth Token]]
 	- [[Repository Model]]
 	- [[User Model]]
 	- [[Milestone Model]]
 	- [[Label Model]]
 	- [[Issue Model]]
-	- [[GH Auth Token]]
 - Unofficial ZenHub API
 	- [[Unofficial ZenHub Dependencies Endpoint]]
 - [[Legacy Endpoints]]

@@ -5,6 +5,7 @@ System specifications.
 - [Repositories](#repository)
 	- [List Repositories](#list-repositories)
 - [Users](#users)
+	- [Login](#login)
 	- [List Users](#list-users)
 - [Milestones](#milestones)
 	- [List Milestones](#list-milestones)
@@ -22,6 +23,11 @@ List all available GitHub repositories.
 Fulfilled by [[Repositories Service#list]]
 
 # Users
+## Login
+Login to GitHub via OAuth.  
+
+TODO: Decide if we want to login via ZenHub for each user or have 1 ZenHub API token for the entire application.
+
 ## List Users
 Retrieve all users who have participated in a repository.
 
