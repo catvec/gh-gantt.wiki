@@ -10,6 +10,39 @@ Retrieves a list of issues for a repository.
 By default returns all open issues in a repository. A series of filters can be 
 provided to augment the results returned.  
 
+Process:
+
+- Get GitHub issues
+	- Issues which match filter criteria are retrieved using the GitHub API
+- Get ZenHub issue information
+	- Get issue dependencies, milestones, epics, and estimate info using the 
+		ZenHub API
+- Calculate issue duration
+	- Ensure all issues have an estimate
+		- If an issue does not have an estimate set the estimate to a configured 
+			default value of 3
+	- Determine every issue's parent duration
+		- If the issue is assigned to a milestone
+			- The parent duration is the end - start date of the milestone
+			- An issue being directly assigned to a milestone takes precedent 
+				over all other milestone relationships
+		- If the issue is part of an epic which is part of a milestone
+			- The parent duration is the end - start date of the epic milestone
+			- If the issue is assigned to multiple epics which have different
+				milestones use the earliest start date and the latest end date 
+				from all the milestones
+	- Find total number of estimate points in the parent duration
+	- Divide the issue's estimate by the total number of estimate points in 
+		the parent duration
+	- Multiple the divided estimate number by the parent duration = issue 
+		duration
+- Construct issue DAG
+	- A directed acyclic graph representing issues and their dependencies is 
+		created
+- Determine issue completion order
+	- Topological sort is used to obtain the order in which issues must be 
+		completed
+
 Request:
 
 - Repository GitHub Id (String)
