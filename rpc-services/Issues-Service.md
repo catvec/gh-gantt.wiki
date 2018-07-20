@@ -57,6 +57,9 @@ Process:
 			you build out their sub-graphs lines. These sub graphs can reference 
 			nodes for other developer's issues to determine the path needed to 
 			complete issues
+			- This could be done by maintaining a HEAD reference for each 
+				developer in the graph, and added the next task for that dev 
+				after the head
 	- To achieve correct ordering for UI epics always list all their children 
 		as blockers
 	- 
