@@ -26,7 +26,8 @@ Process:
 			- The parent duration is the end - start date of the milestone
 			- An issue being directly assigned to a milestone takes precedent 
 				over all other milestone relationships
-		- If the issue is part of an epic which is part of a milestone
+		- If the issue is part of an epic, or is an epic, which is part of a 
+			milestone
 			- The parent duration is the end - start date of the epic milestone
 			- If the issue is assigned to multiple epics which have different
 				milestones use the earliest start date and the latest end date 
@@ -37,8 +38,23 @@ Process:
 	- Multiple the divided estimate number by the parent duration = issue 
 		duration
 - Construct issue DAG
-	- A directed acyclic graph representing issues and their dependencies is 
-		created
+	- A directed acyclic graph representing issues and their dependencies
+	- Starts with the issue with the earliest start date
+	- TODO: Figure out how to handle issues with no start / end dates, only 
+		duration
+		- If an issue is not dated then order the issue next in the sequence of
+			time available
+		- Construct dependencies between the not dated issue and the issue that 
+			comes before it in the sequence of time available to achieve correct 
+			ordering
+	- TODO: Take into account multiple developers
+		- Pretending no issues are blocked by one another: Developer A's task 
+			can be completed at the same time as developer B's task
+		- When determining sequence / timing of issues have a separate sequence 
+			for each developer, b/c than can work in parallel
+	- To achieve correct ordering for UI epics always list all their children 
+		as blockers
+	- 
 - Determine issue completion order
 	- Topological sort is used to obtain the order in which issues must be 
 		completed
