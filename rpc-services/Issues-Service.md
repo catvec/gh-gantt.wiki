@@ -52,6 +52,11 @@ Process:
 			can be completed at the same time as developer B's task
 		- When determining sequence / timing of issues have a separate sequence 
 			for each developer, b/c than can work in parallel
+		- Perhaps make a dag with a starting node for each developer, where 
+			each developer's first assigned issue is the start node, and then 
+			you build out their sub-graphs lines. These sub graphs can reference 
+			nodes for other developer's issues to determine the path needed to 
+			complete issues
 	- To achieve correct ordering for UI epics always list all their children 
 		as blockers
 	- 
