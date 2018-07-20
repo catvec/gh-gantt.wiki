@@ -5,4 +5,4 @@ View to authenticate user with GitHub and ZenHub.
 - [Login](#login)
 
 # Login
-![Login view](https://raw.githubusercontent.com/Noah-Huppert/gh-gantt/master/wiki-resources/views/login-view.svg)
+![Login view](https://raw.githubusercontent.com/wiki/Noah-Huppert/gh-gantt/views/login-view.png)
