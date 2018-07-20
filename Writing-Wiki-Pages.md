@@ -5,10 +5,7 @@ Guide detailing the tricky aspects of writing a wiki page.
 - [Adding Images](#adding-images)
 
 # Adding Images
-The GitHub wiki system does not allow you to link to images in the wiki GitHub 
-repository.  
+Export the image as a bitmap image format.  
 
-Instead you must place images in the main GitHub repository master branch and 
-link to them from the wiki.  
-
-Place images in the `wiki-resources` directory in the main GitHub repository.
+Link to it via the URL:
+`https://raw.githubusercontent.com/wiki/Noah-Huppert/gh-gantt/<path inside wiki repo>`
