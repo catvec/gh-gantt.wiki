@@ -3,6 +3,7 @@
 - [[Technical Design]]
 - Views
 	- [[Login View]]
+	- [[Account View]]
 	- [[Gantt Chart View]]
 - RPC Services
 	- [[Users Service]]
