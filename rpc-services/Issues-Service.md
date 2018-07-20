@@ -39,7 +39,32 @@ Process:
 		duration
 - Construct issue DAG
 	- A directed acyclic graph representing issues and their dependencies
-	- Starts with the issue with the earliest start date
+	- Build assignee unaware DAG
+		- First build a DAG using issue dependency information
+		- Then sort topologically
+		- Traverse DAG in topologically sorted order
+			- Place issues with no dependencies after the issues that are in the
+				same milestone
+	- Build assignee aware DAG
+		- Track a separate head for each developer
+			- Track a head for unassigned issues as well
+			- Each starts with the earliest issue assigned to the developer
+			- When adding issues to the graph add the issue after the assigned 
+				developers current head node
+				- HEAD -> new issue
+				- As a post requisite of the head node
+			- When adding new issues still also respect the dependencies to 
+				other issues that existed before (From ZenHub)
+		- Traverse the assignee unaware DAG in topologically sorted order
+		- For each issue add it after the correct assignee's head
+		- TODO: Think about how to ensure that unassigned issues still end up in
+			the correct order time wise, to respect the milestone
+	- TODO: Figure out how the assignee aware DAG can be topologically sorted 
+		and have issues being completed in parrallel, maybe trip a part of the 
+		assignee away DAG and then topologically sort
+	- TODO: Figure out how to make more efficient, maybe so 2 DAGs don't have 
+		to be created
+	- 
 	- TODO: Figure out how to handle issues with no start / end dates, only 
 		duration
 		- If an issue is not dated then order the issue next in the sequence of
