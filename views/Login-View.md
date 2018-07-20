@@ -5,4 +5,4 @@ View to authenticate user with GitHub and ZenHub.
 - [Login](#login)
 
 # Login
-![Login view](views/login-view.svg)
+[Login view](views/login-view.svg)
