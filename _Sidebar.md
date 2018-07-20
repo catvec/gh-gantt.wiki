@@ -1,6 +1,9 @@
 - [[Home]]
 - [[Requirements]]
 - [[Technical Design]]
+- Views
+	- [[Login View]]
+	- [[Gantt Chart View]]
 - RPC Services
 	- [[Users Service]]
 	- [[GitHub Auth Service]]
