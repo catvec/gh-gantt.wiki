@@ -56,7 +56,7 @@ APIs but for certain pieces of data there is no other option.
 # Services
 GH Gantt breaks different concerns into different services.  
 
-Services communicate with the frontend and each other via GRPC.  
+Services send data via an HTTP API.
 
 Services will not be split out into separate servers. Instead they will run 
 under one monolithic application. The purpose of using services is not to split 
@@ -67,6 +67,6 @@ Services will be written in Go.
 # Frontend
 React Js will be used to display data to the user.  
 
-The frontend will use GRPC to communicate with services.  
+The frontend will use an HTTP API to communicate with services.  
 
-The frontend will be written in Dart and transpiled to javascript.
+The frontend will be written in Javascript.

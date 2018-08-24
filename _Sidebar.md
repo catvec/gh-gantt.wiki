@@ -5,7 +5,7 @@
 	- [[Login View]]
 	- [[Account View]]
 	- [[Gantt Chart View]]
-- RPC Services
+- API Services
 	- [[Users Service]]
 	- [[GitHub Auth Service]]
 	- [[GitHub Access Tokens Service]]
