@@ -1,4 +1,4 @@
-# Labels Service
+# Labels Endpoints
 Actions related to GitHub issue labels.
 
 # Table Of Contents
@@ -7,10 +7,13 @@ Actions related to GitHub issue labels.
 # List
 Lists all labels in a repository.  
 
-Request:
+## Request
+`GET /api/v1/labels`  
 
-- Repository GitHub Id (String)
+Query parameters:
 
-Response:
+- `repository_github_id` (String)
 
-- Labels ([][[Label Model]])
+## Response
+
+- `labels` ([][[Label Model]])
