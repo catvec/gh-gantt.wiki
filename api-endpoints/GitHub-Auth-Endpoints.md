@@ -30,6 +30,8 @@ token and stores it in a [[GitHub Access Token Model]] using the
 ## Request
 `POST /api/v1/auth/exchange`  
 
+Body:
+
 - `code` (String)
 
 ## Response
