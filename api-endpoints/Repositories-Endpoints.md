@@ -1,4 +1,4 @@
-# Repositories Service
+# Repositories Endpoints
 Actions related to GitHub repositories.
 
 # Table Of Contents
@@ -7,8 +7,9 @@ Actions related to GitHub repositories.
 # List
 Retrieve all of a user's GitHub repositories.  
 
-Request: None (GitHub user is provided by the authentication context)
+## Request
+`GET /api/v1/repositories`  
 
-Response:
+## Response
 
-- Repositories ([][[Repository Model]])
+- `repositories` ([][[Repository Model]])
