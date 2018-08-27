@@ -14,9 +14,7 @@ Actions:
 - Redirects to `https://github.com/login/oauth/authorize`
 	- With the `state` query parameter set to the login attempt model's 
 		state field
-	- With the `redirect_uri` query parameter set to the
-		[[GitHub OAuth Callback Endpoint]]'s url, using the login attempt 
-		model's id as the `login_attempt_id` URL parameter
+	- With the `redirect_uri` query parameter set to the application homepage
 
 ## Request
 `GET /api/v1/auth/login`  
