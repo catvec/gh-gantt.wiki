@@ -1,4 +1,4 @@
-# Users Service
+# Users Endpoints
 Actions related to GitHub Users.
 
 # Table Of Contents
@@ -7,10 +7,13 @@ Actions related to GitHub Users.
 # List
 List all users who have participated in a repository's issues.
 
-Request:
+## Request
+`GET /api/v1/users/list`
 
-- Repository GitHub Id (String)
+Query parameters:
 
-Response:
+- `repository_github_id` (String)
 
-- Users ([][[User Model]])
+## Response
+
+- `users` ([][[User Model]])
