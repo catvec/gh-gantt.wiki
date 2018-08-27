@@ -25,7 +25,7 @@ Redirects to the GitHub API's authorize endpoint.
 # Exchange OAuth Code
 Exchanges a short lived GitHub OAuth code for a longer living GitHub access 
 token and stores it in a [[GitHub Access Token Model]] using the 
-[[GitHub Access Tokens Endpoints]].
+[[GitHub Access Tokens Service]].
 
 ## Request
 `POST /api/v1/auth/exchange`  
