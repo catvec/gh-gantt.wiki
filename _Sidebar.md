@@ -14,8 +14,6 @@
 	- [[Milestones Endpoints]]
 	- [[Labels Endpoints]]
 	- [[Issues Endpoints]]
-- HTTP Endpoints
-	- [[GitHub Login Endpoint]]
 - Models
 	- [[User Model]]
 	- [[GitHub Login Attempt Model]]
