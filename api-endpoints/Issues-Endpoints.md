@@ -1,4 +1,4 @@
-# Issues Service
+# Issues Endpoints
 Actions related to GitHub issues.
 
 # Table Of Contents
@@ -92,18 +92,18 @@ Process:
 	- Topological sort is used to obtain the order in which issues must be 
 		completed
 
-Request:
+## Request
 
-- Repository GitHub Id (String)
-- Start date (Optional, Date time)
-- End date (Optional, Date time)
-- Milestone ZenHub Ids (Optional, []String)
-- Assignee GitHub Ids (Optional, []String)
-- Status (Optional, String)
+- `repository` GitHub Id (String)
+- `start_date` (Optional, Date time)
+- `end_date` (Optional, Date time)
+- `milestone_zenhub_ids` (Optional, []String)
+- `assignee_github_ids` (Optional, []String)
+- `status` (Optional, String)
 	- Either "open" or "closed"
 	- Defaults to "open"
 
-Response:
+## Response
 
-- Issues ([][[Issue Model]])
+- `issues` ([][[Issue Model]])
 	- List of correctly ordered issues matching the provided filter criteria
