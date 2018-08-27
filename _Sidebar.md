@@ -5,18 +5,17 @@
 	- [[Login View]]
 	- [[Account View]]
 	- [[Gantt Chart View]]
-- API Services
-	- [[Users Service]]
-	- [[GitHub Auth Service]]
-	- [[GitHub Access Tokens Service]]
-	- [[ZenHub API Tokens Service]]
-	- [[Repositories Service]]
-	- [[Milestones Service]]
-	- [[Labels Service]]
-	- [[Issues Service]]
+- API Endpoints
+	- [[Users Endpoints]]
+	- [[GitHub Auth Endpoints]]
+	- [[GitHub Access Tokens Endpoints]]
+	- [[ZenHub API Tokens Endpoints]]
+	- [[Repositories Endpoints]]
+	- [[Milestones Endpoints]]
+	- [[Labels Endpoints]]
+	- [[Issues Endpoints]]
 - HTTP Endpoints
 	- [[GitHub Login Endpoint]]
-	- [[GitHub OAuth Callback Endpoint]]
 - Models
 	- [[User Model]]
 	- [[GitHub Login Attempt Model]]
