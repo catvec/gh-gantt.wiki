@@ -1,4 +1,4 @@
-# Milestones Service
+# Milestones Endpoints
 Actions related to ZenHub milestones.
 
 # Table Of Contents
@@ -7,13 +7,16 @@ Actions related to ZenHub milestones.
 # List
 Retrieve all milestones in a repository.  
 
-Request:
+## Request
+`GET /api/v1/milestones`  
 
-- Repository GitHub Id (String)
-- Status (Optional, String)
+Query parameters:
+
+- `repository_github_id` (String)
+- `status` (Optional, String)
 	- Either "open" or "closed"
 	- Defaults to "open"
 
-Response:
+## Response
 
-- Milestones ([][[Milestone Model]])
+- `milestones` ([][[Milestone Model]])
