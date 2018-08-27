@@ -8,12 +8,14 @@
 - API Endpoints
 	- [[Users Endpoints]]
 	- [[GitHub Auth Endpoints]]
-	- [[GitHub Access Tokens Endpoints]]
 	- [[ZenHub API Tokens Endpoints]]
 	- [[Repositories Endpoints]]
 	- [[Milestones Endpoints]]
 	- [[Labels Endpoints]]
 	- [[Issues Endpoints]]
+- Internal Services
+	- [[Overview | Internal Services Overview]]
+	- [[GitHub Access Tokens Service]]
 - Models
 	- [[User Model]]
 	- [[GitHub Login Attempt Model]]
