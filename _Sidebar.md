@@ -23,7 +23,5 @@
 	- [[Milestone Model]]
 	- [[Label Model]]
 	- [[Issue Model]]
-- Unofficial ZenHub API
-	- [[Unofficial ZenHub Dependencies Endpoint]]
 - [[Legacy Endpoints]]
 - [[Writing Wiki Pages]]
