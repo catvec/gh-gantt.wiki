@@ -33,6 +33,8 @@ token and stores it in a [[GitHub Access Token Model]] using the
 Body:
 
 - `code` (String)
+- `state` (String)
+	- State parameter provided by GitHub OAuth redirect
 
 ## Response
 

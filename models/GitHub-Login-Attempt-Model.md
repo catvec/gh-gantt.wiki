@@ -12,7 +12,7 @@ login attempts.
 	- Date and time login attempt happened
 	- Used to delete model after 5 minutes
 - State (String)
-	- Unique value given to the GitHub authorize endpoint and returned to the 
-		[[GitHub OAuth Callback Endpoint]]
+	- Unique value given to the GitHub authorize endpoint and returned to 
+		[[GitHub Auth Endpoints#exchange-oauth-code]]
 	- Used to ensure that the request to login via GitHub came from the 
 		application itself
