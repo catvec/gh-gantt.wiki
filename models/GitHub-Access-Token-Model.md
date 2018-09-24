@@ -7,5 +7,5 @@ internally to authenticate with the GitHub API.
 ## Data
 
 - GitHub User Id (String)
-- Access Token (String)
+- Encrypted Access Token (String)
 	- Encrypted GitHub API token
