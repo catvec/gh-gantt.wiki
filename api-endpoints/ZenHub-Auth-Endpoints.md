@@ -13,7 +13,7 @@ Stores a ZenHub API token in the provided JWT.
 Body:
 
 - `auth_token` (String)
-- `zenhub_api_token` (String)
+- `zenhub_auth_token` (String)
 
 ## Response
 
