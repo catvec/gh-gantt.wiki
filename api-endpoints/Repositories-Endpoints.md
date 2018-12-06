@@ -12,4 +12,6 @@ Retrieve all of a user's GitHub repositories.
 
 ## Response
 
-- `repositories` ([][[Repository Model]])
+- `repositories` (Map[String][][[Repository Model]])
+	- Keys in map are organization names
+	- Values in map are lists of repository names
