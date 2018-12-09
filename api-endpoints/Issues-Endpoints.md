@@ -39,6 +39,9 @@ Process:
 		- Args: Work duration, Not before date time, No record
 		- Returns Date range for work
 		- Side effects: Records work in table if no record argument is false
+	- Work tables discard weekends
+	- Work tables use fractions of days as units, not hours. Allows users to 
+		define their own working hours
 - Calculate issue duration
 	- Traverse graph
 	- Start at root
