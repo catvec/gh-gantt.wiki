@@ -19,10 +19,6 @@ Process:
 	- If issue doesn't have estimate, default to 1
 	- Milestone start dates
 		- If milestone doesn't have start date, use created on date
-- Find ZenHub estimate points to time conversion
-	- Sum up total number of estimate points in each milestone
-	- Conversion: `(# days in milestone) / (# of estimate points in milestone)`
-	- Record for each milestone
 - Assemble graph
 	- Nodes are issues, edges are dependencies
 	- Create root
@@ -30,6 +26,12 @@ Process:
 	- If no blocker issue parent is root
 - Assign priority to issues
 	- Priority = number of children
+- Find ZenHub estimate points to time conversion
+	- For each milestone
+		- Find issue with highest number of children which are also in milestone
+		- Sum up this chain's estimate points
+		- Conversion: `(# days in milestone) / (# of estimate points in longest 
+			chain)`
 - Initialize work tables
 	- Each assignee in each milestone has a separate work table
 	- Work table holds date ranges assignee has work
