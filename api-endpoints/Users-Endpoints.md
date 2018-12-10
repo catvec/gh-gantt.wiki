@@ -3,6 +3,7 @@ Actions related to GitHub Users.
 
 # Table Of Contents
 - [List](#list)
+- [Search](#search)
 
 # List
 List all users who have participated in a repository's issues.
@@ -13,6 +14,21 @@ List all users who have participated in a repository's issues.
 Query parameters:
 
 - `repository_github_id` (String)
+
+## Response
+
+- `users` ([][[User Model]])
+
+
+# Search
+Search for a user by name.
+
+## Request
+`GET /api/v0/users/search`
+
+Query parameters:
+
+- `name` (String)
 
 ## Response
 
